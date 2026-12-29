@@ -29,7 +29,7 @@ Aplicação web local desenvolvida em **Python puro** (sem dependências externa
 
 1. **Clone este repositório** (ou baixe o arquivo `megasena_app.py`):
    ```bash
-   git clone https://github.com/womoraes/gerador-megasena-pro.git
+   git clone https://github.com
    cd gerador-megasena-pro
 
 🏗️ Arquitetura do Projeto
