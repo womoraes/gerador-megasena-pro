@@ -25,7 +25,7 @@ Aplicação para geração de palpites da Mega-Sena com **entropia criptográfic
 Você pode utilizar a aplicação de duas formas:
 
 ### Opção 1: Versão Web (Online via GitHub Pages)
-Basta abrir **[https://github.io](https://github.io)** diretamente no navegador do computador ou celular. Todo o processamento ocorre localmente no seu dispositivo.
+Basta abrir **[https://womoraes.github.io/gerador-megasena-pro/](https://womoraes.github.io/gerador-megasena-pro/)** diretamente no navegador do computador ou celular. Todo o processamento ocorre localmente no seu dispositivo.
 
 ### Opção 2: Versão Desktop Local (Python)
 
