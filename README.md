@@ -4,7 +4,7 @@ markdown
 Aplicação para geração de palpites da Mega-Sena com **entropia criptográfica**, gestão financeira de bolões multi-lotes, controle nominal de participantes e conferência automática de resultados.
 
 🌐 **Acesse online agora (sem instalar nada):**  
-👉 **[https://github.io](https://github.io)**
+👉 **[https://womoraes.github.io/gerador-megasena-pro/](https://github.io)**
 
 ---
 
