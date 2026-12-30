@@ -1,12 +1,16 @@
+markdown
 # 🍀 Gerador Mega-Sena Pro • Bolão
 
-Aplicação web local desenvolvida em **Python puro** (sem dependências externas) para geração de palpites da Mega-Sena com entropia criptográfica, gestão financeira de bolões, controle nominal de participantes e conferência automática de resultados.
+Aplicação para geração de palpites da Mega-Sena com **entropia criptográfica**, gestão financeira de bolões multi-lotes, controle nominal de participantes e conferência automática de resultados.
+
+🌐 **Acesse online agora (sem instalar nada):**  
+👉 **[https://github.io](https://github.io)**
 
 ---
 
 ## ✨ Funcionalidades
 
-* **Aleatoriedade Criptográfica:** Utiliza `secrets.SystemRandom()` (baseado na entropia do sistema operacional) para gerar dezenas únicas de `01` a `60` com alta imprevisibilidade.
+* **Aleatoriedade Criptográfica:** Utiliza `secrets.SystemRandom()` na versão Python e `window.crypto.getRandomValues()` na versão Web para gerar dezenas únicas de `01` a `60` com alta imprevisibilidade.
 * **Lançamento Multi-Lotes:** Permite configurar até **3 opções simultâneas** de volantes com diferentes quantidades de dezenas (de `6` a `20` números por jogo) no mesmo bolão.
 * **Cálculo Oficial de Preços & Cotas:** Calcula automaticamente o custo unitário, subtotais por lote, valor total do bolão e divisão exata por participante com base na tabela oficial da Mega-Sena.
 * **Sugestão por Orçamento Alvo:** Informe o valor total arrecadado pelo grupo para receber uma sugestão automática de distribuição de jogos dentro do limite financeiro.
@@ -16,29 +20,48 @@ Aplicação web local desenvolvida em **Python puro** (sem dependências externa
 * **Relatório & Comprovante:** Gera um resumo completo pronto para **copiar para o WhatsApp**, **baixar em `.txt`** ou **imprimir / salvar em PDF**.
 
 ---
+## 🚀 Como Usar
 
-## 🛠️ Requisitos
+Você pode utilizar a aplicação de duas formas:
 
+### Opção 1: Versão Web (Online via GitHub Pages)
+Basta abrir **[https://github.io](https://github.io)** diretamente no navegador do computador ou celular. Todo o processamento ocorre localmente no seu dispositivo.
+
+### Opção 2: Versão Desktop Local (Python)
+
+#### Requisitos
 * **Python 3.10 ou superior**
-* Navegador web moderno (Chrome, Edge, Firefox, Safari)
-* **Nenhuma biblioteca externa necessária** (utiliza apenas módulos da biblioteca padrão: `http.server`, `secrets`, `json`, `urllib.parse`, `threading`, `webbrowser` e `datetime`).
+* **Nenhuma biblioteca externa necessária** (utiliza apenas módulos nativos: `http.server`, `secrets`, `json`, `urllib.parse`, `threading`, `webbrowser` e `datetime`).
 
----
-
-## 🚀 Como Executar
-
-1. **Clone este repositório** (ou baixe o arquivo `megasena_app.py`):
+#### Passos para execução
+1. **Clone este repositório:**
    ```bash
    git clone https://github.com
    cd gerador-megasena-pro
 
+---
+2. Execute a aplicação:
+
+python megasena_app.py
+
+(Em ambientes Linux/macOS, utilize python3 megasena_app.py se necessário).
+
+3. Acesse a interface:
+O navegador será aberto automaticamente no endereço http://127.0.0.1:8080. Para encerrar o servidor, pressione Ctrl + C no terminal.
+
 🏗️ Arquitetura do Projeto
 
-O projeto foi desenhado em arquivo único (Single-File App) para facilitar a portabilidade e o estudo:
-text
 gerador-megasena-pro/
-├── megasena_app.py   # Servidor HTTP, API REST local, regras de negócio e Front-end embutido
-└── README.md         # Documentação do projeto
+index.html
+# Versão Web estática hospedada no GitHub Pages (Web Crypto API)
+megasena_app.py
+# Servidor HTTP local, API REST e Front-end em Python puro (secrets)
+README.md
+# Documentação do projeto
+LICENSE
+# Licença MIT
+.gitignore
+# Arquivos ignorados pelo controle de versão
 
 Endpoints da API Local
 
